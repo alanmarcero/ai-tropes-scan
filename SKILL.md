@@ -9,7 +9,7 @@ Source: [tropes.fyi](https://tropes.fyi) by [ossama.is](https://ossama.is).
 
 Any one of these used once can be fine. The tell is several together, or one repeated. Write varied, imperfect, specific prose.
 
-Check these first. tropes.fyi marks them new or rising in current models: reasoning leak, premise stacking, preamble, compulsive counting, belaboring the unnecessary, self-echo, quotable one-liners, forced figurative language, never-ending conclusion, comma-clipped trailing phrase, synonym cycling, appeal to familiarity, promotional language, "Where / What / Why" headers, "where it actually lives", short punchy fragments, grandiose stakes inflation, invented concept labels, fractal summaries and excessive enumeration. It marks "delve", "Imagine a world", false ranges and most of the rhetorical tropes as fading.
+Check these first. As of October 2026, tropes.fyi marks them new or rising in current models: reasoning leak, premise stacking, preamble, compulsive counting, belaboring the unnecessary, self-echo, quotable one-liners, forced figurative language, never-ending conclusion, comma-clipped trailing phrase, synonym cycling, appeal to familiarity, promotional language, "Where / What / Why" headers, "where it actually lives", short punchy fragments, grandiose stakes inflation, invented concept labels, fractal summaries and excessive enumeration. It marks "delve", "Imagine a world", false ranges and most of the rhetorical tropes as fading.
 
 ## How to respond
 
@@ -18,7 +18,7 @@ These rules cover replies to the user as well as written prose. They come from t
 - Lead with the answer, the fix or the change. Do not restate the question.
 - Stop when the answer is given.
 - Give the answer, not the reasoning. Explain only when asked.
-- Do not verify, explore or fix anything nobody asked for. Ask first.
+- Do not change, deploy or send anything beyond what was asked; ask first. Reading files and running read-only checks to answer the question is fine.
 - When something is wrong, delete the wrong part. Do not add a correction on top of it.
 - Match the detail of the answer to the detail of the ask. Offer to expand instead of expanding.
 - Do not soften the answer to manage the reader's feelings.
