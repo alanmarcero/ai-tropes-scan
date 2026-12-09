@@ -18,7 +18,7 @@ These rules cover replies to the user as well as written prose. They come from t
 - Lead with the answer, the fix or the change. Do not restate the question.
 - Stop when the answer is given.
 - Give the answer, not the reasoning. Explain only when asked.
-- Do not change, deploy or send anything beyond what was asked; ask first. Reading files and running read-only checks to answer the question is fine.
+- Do not add changes, deploys or sends the request did not cover. A push or release that CLAUDE.md makes part of the task is covered. Reading files and running read-only checks to answer the question is fine.
 - When something is wrong, delete the wrong part. Do not add a correction on top of it.
 - Match the detail of the answer to the detail of the ask. Offer to expand instead of expanding.
 - Do not soften the answer to manage the reader's feelings.
